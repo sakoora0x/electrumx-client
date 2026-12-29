@@ -1,0 +1,31 @@
+[package]
+name = "electrumx-client"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.85"
+license = "MIT OR Apache-2.0"
+description = "Minimal synchronous ElectrumX JSON-RPC client: script-hash history, UTXOs and balances"
+repository = "https://github.com/sakoora0x/electrumx-client"
+keywords = ["bitcoin", "electrum", "electrumx", "jsonrpc", "client"]
+categories = ["cryptography::cryptocurrencies", "network-programming"]
+readme = "README.md"
+
+[lib]
+name = "electrumx_client"
+path = "src/lib.rs"
+
+[dependencies]
+hex = "0.4"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.10"
+thiserror = "2"
+
+[lints.rust]
+missing_docs = "warn"
+unsafe_code = "forbid"
+unused_qualifications = "warn"
+elided_lifetimes_in_paths = "warn"
+
+[lints.clippy]
+all = { level = "warn", priority = -1 }
